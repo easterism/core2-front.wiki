@@ -1,25 +1,20 @@
 Для разработки модулей нужно развернуть ядро системы на платформе Linux с php8.0 (или выше), MySQL и Nginx (или Apache2). Ядро может быть размещено в домашней директории Nginx или директории виртуального хоста. 
 
-1. Клонировать проект
+1. Клонировать проект. Он включает в себя ядро core2 в виде субмодуля
 
 ```
 git clone https://github.com/easterism/core2-front.git /var/www/htdocs
 ```
 
-2. Клонировать ядро и выполнить инструкции по созданию базы данных (из readme файла)
 
-```
-git clone https://github.com/easterism/core2.git /var/www/htdocs/core2
-```
-
-3. Прописать секцию для своего хоста в файле `conf.ini` в корне проекта. По умолчанию используются данные из секции [production].
+2. Прописать секцию для своего хоста в файле `conf.ini` в корне проекта. По умолчанию используются данные из секции [production].
 
 ```
 [production]
 system.timezone = Europe/Minsk
-system.name     = AutoParts24
+system.name     = MyProject
 system.logo     = logo.png
-system.host     = autoparts24.by
+system.host     = MyProject.local
 
 system.theme.name     = material
 system.theme.login_bg = login.png
@@ -113,3 +108,5 @@ class ModAjax extends ajaxFunc {
 4. После сохранения обновить страницу. Модуль появится в главном меню.
 
 ### Установка модуля из пакета или репозитория.
+
+Under construction
